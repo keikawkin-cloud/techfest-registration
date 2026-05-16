@@ -1,0 +1,504 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>TechFest 2026 Registration</title>
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+<style>
+
+*{
+  margin:0;
+  padding:0;
+  box-sizing:border-box;
+}
+
+body{
+
+  font-family:'Poppins',sans-serif;
+
+  background:
+  linear-gradient(135deg,#4f46e5,#7c3aed,#ec4899);
+
+  min-height:100vh;
+
+  overflow-y:auto;
+
+  padding:40px 20px;
+
+  display:flex;
+
+  justify-content:center;
+
+  align-items:flex-start;
+}
+
+/* Background Circles */
+
+.circle{
+
+  position:fixed;
+
+  border-radius:50%;
+
+  background:rgba(255,255,255,0.1);
+
+  animation:float 8s infinite ease-in-out;
+
+  z-index:0;
+}
+
+.circle1{
+
+  width:220px;
+
+  height:220px;
+
+  top:-60px;
+
+  left:-60px;
+}
+
+.circle2{
+
+  width:300px;
+
+  height:300px;
+
+  bottom:-100px;
+
+  right:-100px;
+
+  animation-delay:2s;
+}
+
+@keyframes float{
+
+  0%{
+    transform:translateY(0px);
+  }
+
+  50%{
+    transform:translateY(20px);
+  }
+
+  100%{
+    transform:translateY(0px);
+  }
+
+}
+
+.container{
+
+  width:100%;
+
+  max-width:450px;
+
+  background:rgba(255,255,255,0.15);
+
+  backdrop-filter:blur(12px);
+
+  border:1px solid rgba(255,255,255,0.2);
+
+  border-radius:25px;
+
+  padding:35px;
+
+  color:white;
+
+  box-shadow:0 8px 32px rgba(0,0,0,0.25);
+
+  position:relative;
+
+  z-index:10;
+
+  margin-bottom:30px;
+}
+
+.logo{
+
+  text-align:center;
+
+  font-size:50px;
+
+  margin-bottom:10px;
+}
+
+h1{
+
+  text-align:center;
+
+  font-size:30px;
+
+  margin-bottom:8px;
+}
+
+.subtitle{
+
+  text-align:center;
+
+  opacity:0.85;
+
+  margin-bottom:28px;
+
+  font-size:14px;
+}
+
+.input-box{
+
+  margin-bottom:20px;
+}
+
+.input-box label{
+
+  display:block;
+
+  margin-bottom:8px;
+
+  font-weight:500;
+}
+
+.input-box input,
+.input-box select,
+.input-box textarea{
+
+  width:100%;
+
+  padding:14px;
+
+  border:none;
+
+  border-radius:14px;
+
+  outline:none;
+
+  background:rgba(255,255,255,0.2);
+
+  color:white;
+
+  font-size:15px;
+}
+
+.input-box input::placeholder,
+textarea::placeholder{
+
+  color:#eeeeee;
+}
+
+select option{
+
+  color:black;
+}
+
+textarea{
+
+  resize:none;
+}
+
+button{
+
+  width:100%;
+
+  padding:15px;
+
+  border:none;
+
+  border-radius:14px;
+
+  background:white;
+
+  color:#4f46e5;
+
+  font-size:17px;
+
+  font-weight:600;
+
+  cursor:pointer;
+
+  transition:0.3s;
+}
+
+button:hover{
+
+  transform:translateY(-3px);
+
+  box-shadow:0 10px 20px rgba(0,0,0,0.25);
+}
+
+#success{
+
+  text-align:center;
+
+  margin-top:18px;
+
+  font-weight:600;
+
+  color:#d1fae5;
+}
+
+.footer{
+
+  text-align:center;
+
+  margin-top:20px;
+
+  font-size:12px;
+
+  opacity:0.7;
+}
+
+/* Mobile Responsive */
+
+@media(max-width:500px){
+
+  .container{
+
+    padding:25px;
+  }
+
+  h1{
+
+    font-size:24px;
+  }
+
+}
+
+</style>
+
+</head>
+
+<body>
+
+<div class="circle circle1"></div>
+
+<div class="circle circle2"></div>
+
+<div class="container">
+
+  <div class="logo">🎓</div>
+
+  <h1>TechFest 2026</h1>
+
+  <p class="subtitle">
+    Student Event Registration Form
+  </p>
+
+  <form id="registrationForm">
+
+    <!-- FULL NAME -->
+
+    <div class="input-box">
+
+      <label>Full Name</label>
+
+      <input
+      type="text"
+      id="name"
+      placeholder="Enter your full name"
+      required>
+
+    </div>
+
+    <!-- EMAIL -->
+
+    <div class="input-box">
+
+      <label>Email Address</label>
+
+      <input
+      type="email"
+      id="email"
+      placeholder="example@gmail.com"
+      required>
+
+    </div>
+
+    <!-- PHONE -->
+
+    <div class="input-box">
+
+      <label>Phone Number</label>
+
+      <input
+      type="text"
+      id="phone"
+      placeholder="01XXXXXXXXX"
+      required>
+
+    </div>
+
+    <!-- CLASS -->
+
+    <div class="input-box">
+
+      <label>Select Class</label>
+
+      <select id="studentClass" required>
+
+        <option value="">Choose Class</option>
+
+        <option>Class 6</option>
+        <option>Class 7</option>
+        <option>Class 8</option>
+        <option>Class 9</option>
+        <option>Class 10</option>
+        <option>Class 11</option>
+        <option>Class 12</option>
+
+      </select>
+
+    </div>
+
+    <!-- DEPARTMENT -->
+
+    <div
+    class="input-box"
+    id="departmentBox"
+    style="display:none;">
+
+      <label>Department</label>
+
+      <select id="department">
+
+        <option value="">Choose Department</option>
+
+        <option>Science</option>
+
+        <option>Commerce</option>
+
+        <option>Humanities</option>
+
+      </select>
+
+    </div>
+
+    <!-- EVENT -->
+
+    <div class="input-box">
+
+      <label>Select Event</label>
+
+      <select id="event" required>
+
+        <option value="">Choose Event</option>
+
+        <option>Programming Contest</option>
+
+        <option>Hackathon</option>
+
+        <option>Debate Competition</option>
+
+        <option>Cultural Night</option>
+
+        <option>Quiz Competition</option>
+
+      </select>
+
+    </div>
+
+    <!-- MESSAGE -->
+
+    <div class="input-box">
+
+      <label>Message</label>
+
+      <textarea
+      rows="4"
+      id="message"
+      placeholder="Write something..."></textarea>
+
+    </div>
+
+    <!-- SUBMIT BUTTON -->
+
+    <button type="submit">
+      Register Now
+    </button>
+
+    <!-- SUCCESS MESSAGE -->
+
+    <div id="success"></div>
+
+  </form>
+
+  <div class="footer">
+    © 2026 College TechFest
+  </div>
+
+</div>
+
+<script>
+
+/* CLASS + DEPARTMENT */
+
+const studentClass =
+document.getElementById("studentClass");
+
+const departmentBox =
+document.getElementById("departmentBox");
+
+const department =
+document.getElementById("department");
+
+
+studentClass.addEventListener("change", ()=>{
+
+  const selectedClass = studentClass.value;
+
+  if(
+    selectedClass === "Class 9" ||
+    selectedClass === "Class 10" ||
+    selectedClass === "Class 11" ||
+    selectedClass === "Class 12"
+  ){
+
+    departmentBox.style.display = "block";
+
+    department.required = true;
+
+  }
+
+  else{
+
+    departmentBox.style.display = "none";
+
+    department.required = false;
+
+    department.value = "";
+  }
+
+});
+
+
+/* FORM SUBMIT */
+
+const form =
+document.getElementById("registrationForm");
+
+const success =
+document.getElementById("success");
+
+
+form.addEventListener("submit",(e)=>{
+
+  e.preventDefault();
+
+  success.innerHTML =
+  "✅ Registration Successful!";
+
+  form.reset();
+
+  departmentBox.style.display = "none";
+
+});
+
+</script>
+
+</body>
+</html>
